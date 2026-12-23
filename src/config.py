@@ -3,7 +3,7 @@ Configuration for SmugMug Downloader.
 
 API credentials can be set in two ways (in order of priority):
 1. Environment variables: SMUGMUG_API_KEY and SMUGMUG_API_SECRET
-2. Interactive CLI prompt (if neither of the above is set)
+2. Interactive CLI prompt (if env vars are not set)
 """
 
 import os
